@@ -1,0 +1,20 @@
+﻿<svg width="820" height="220" viewBox="0 0 820 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+    <linearGradient id="blueG" x1="26" y1="26" x2="166" y2="166" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A84FF"/>
+      <stop offset="1" stop-color="#0A4ECF"/>
+    </linearGradient>
+    <linearGradient id="greenG" x1="54" y1="128" x2="170" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2EE38A"/>
+      <stop offset="1" stop-color="#18C975"/>
+    </linearGradient>
+  </defs>
+  <path d="M62 24H150C187 24 216 53 216 90C216 127 187 156 150 156H111L136 129C140 125 137 118 131 118H72C67 118 64 113 66 109L86 73H62C47 73 36 61 36 46C36 32 47 24 62 24Z" fill="url(#blueG)"/>
+  <path d="M32 186L69 113H126C132 113 135 120 131 124L87 167C82 171 83 179 88 182L108 194C113 197 113 204 108 207L84 219C70 226 52 223 41 212L34 205C29 200 28 192 32 186Z" fill="url(#greenG)"/>
+  <path d="M73 109L150 109C156 109 159 116 155 120L117 157C114 160 109 160 106 157L74 125C70 121 67 114 73 109Z" fill="white"/>
+  <path d="M95 116L132 116C138 116 141 123 137 127L117 146C114 149 109 149 106 146L90 130C86 126 89 116 95 116Z" fill="#0A84FF" opacity="0.12"/>
+  <text x="255" y="150" font-family="Inter, Arial, sans-serif" font-size="112" font-weight="700" fill="#041D52">Profit</text>
+  <text x="588" y="150" font-family="Inter, Arial, sans-serif" font-size="112" font-weight="700" fill="#27D17D">Pay</text>
+</svg>
+
+
